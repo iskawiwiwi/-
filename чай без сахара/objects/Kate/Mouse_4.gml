@@ -1,8 +1,2 @@
-if (!Dialogues.active)
-{
-    start_dialogue([
-        "Привет!",
-        "Я Катя.",
-        "Рада тебя видеть."
-    ]);
-}
+// Например, Left Pressed / клик по спрайту Кати
+dialogue_push(kate_dialogue, "Катя");
